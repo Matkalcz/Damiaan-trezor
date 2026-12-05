@@ -1,0 +1,12 @@
+{
+  "verze": 1,
+  "scrypt": {
+    "log_n": 20,
+    "r": 8,
+    "p": 1
+  },
+  "sul": "tFEKGgkc65EqU3l43Y2m4Q==",
+  "nonce": "+Tn8JulZkCRPJZ7A",
+  "klic": "oeGZOnas1nng+1hpp014n9yen4MrhPTPHMWi51bJbzer+GBvWb64oksfVVJTy8LR5epGKolsOxY3td3ZpZ3i",
+  "vytvoreno": "2026-12-01T16:28:16+00:00"
+}

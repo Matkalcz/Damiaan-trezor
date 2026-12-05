@@ -1,0 +1,76 @@
+{
+  "vytvoreno": "2026-12-04T03:20:08+00:00",
+  "stroj": "DellXPS",
+  "souboru": 873,
+  "velikost_dat": 100011112,
+  "dily": {
+    "trezor.bin.001": "81f0c5e0896b34e62708d162d884c274657d77054babf5b4b2d0f155d214f80f",
+    "trezor.bin.002": "6f002ce5cc0e094de9798255ccbe5074b00f2890a10b909ddf2aec2bf89aa63b"
+  },
+  "vynechano": [
+    {
+      "cesta": "state/backup-pre-openclaw-20260719/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/chrome-headless/",
+      "duvod": "dočasný profil prohlížeče"
+    },
+    {
+      "cesta": "state/codex-fallback-home/",
+      "duvod": "dočasný domov záložního Codexu"
+    },
+    {
+      "cesta": "state/deploy-20260719-openclaw/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deploy-backup-20260821-r45/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deploy-backup-20260821-r45a/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deploy-backups/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deploy-stage-20260821-r45/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deploy-staging/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deployment-backups/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/emergency-snapshots/",
+      "duvod": "nouzové snímky, obsah je v balíku přímo"
+    },
+    {
+      "cesta": "state/fastembed-cache/",
+      "duvod": "model se stáhne znovu"
+    },
+    {
+      "cesta": "state/generated-images/",
+      "duvod": "vygenerované obrázky, už odeslané"
+    },
+    {
+      "cesta": "state/kuba-radio/",
+      "duvod": "nahrávky z rádia, už odeslané Matesovi"
+    },
+    {
+      "cesta": "state/outbound/",
+      "duvod": "odeslané soubory"
+    },
+    {
+      "cesta": "state/tmp/",
+      "duvod": "dočasné soubory"
+    }
+  ]
+}

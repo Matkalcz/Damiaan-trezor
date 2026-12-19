@@ -1,0 +1,14 @@
+{
+  "balik": "20261219-032000",
+  "vytvoreno": "2026-12-19T03:20:31+00:00",
+  "dily": [
+    "trezor.bin.001",
+    "trezor.bin.002",
+    "trezor.bin.003"
+  ],
+  "dily_sha256": {
+    "trezor.bin.001": "c1fecbc93c82e59fb8511891c3a1b90e2f779be4e70b22112991b9806e55db17",
+    "trezor.bin.002": "b809637cee405b4f59be20f4fe2ca86182d8714357e1906fcd8ff8a794ac4e1b",
+    "trezor.bin.003": "a5dfb0319b611e905b9f3bf356d29c6ac9f3a3c3697930dd9d85ceb922944fe5"
+  }
+}

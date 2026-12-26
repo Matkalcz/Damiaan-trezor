@@ -1,0 +1,85 @@
+{
+  "vytvoreno": "2026-12-25T03:20:34+00:00",
+  "stroj": "DellXPS",
+  "souboru": 1183,
+  "velikost_dat": 125497796,
+  "dily": {
+    "trezor.bin.001": "231fb5ce035652a563fe0df116f61e96deb23364d688aa3d612954b6de7b3c58",
+    "trezor.bin.002": "77c5c480a768c54fc8e70072f159f37344bcecd622531f9826d1b7fad5f04451",
+    "trezor.bin.003": "a8409f136a73efb27c9ede4ba9e1a5b460faf9a3e553acc9ea2df627dd11f848"
+  },
+  "vynechano": [
+    {
+      "cesta": "state/backup-pre-openclaw-20260719/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/chrome-headless/",
+      "duvod": "dočasný profil prohlížeče"
+    },
+    {
+      "cesta": "state/codex-fallback-home/",
+      "duvod": "dočasný domov záložního Codexu"
+    },
+    {
+      "cesta": "state/deploy-20260719-openclaw/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deploy-backup-20260821-r45/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deploy-backup-20260821-r45a/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deploy-backups/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deploy-stage-20260821-r45/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deploy-staging/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/deployment-backups/",
+      "duvod": "staré zálohy nasazení"
+    },
+    {
+      "cesta": "state/emergency-snapshots/",
+      "duvod": "nouzové snímky, obsah je v balíku přímo"
+    },
+    {
+      "cesta": "state/fastembed-cache/",
+      "duvod": "model se stáhne znovu"
+    },
+    {
+      "cesta": "state/generated-images/",
+      "duvod": "vygenerované obrázky, už odeslané"
+    },
+    {
+      "cesta": "state/kuba-radio/",
+      "duvod": "nahrávky z rádia, už odeslané Matesovi"
+    },
+    {
+      "cesta": "state/outbound/",
+      "duvod": "odeslané soubory"
+    },
+    {
+      "cesta": "state/shot-profile/",
+      "duvod": "dočasný profil prohlížeče na snímky stránek"
+    },
+    {
+      "cesta": "state/tmp/",
+      "duvod": "dočasné soubory"
+    },
+    {
+      "cesta": "state/voice-lab/",
+      "duvod": "hlasová laboratoř: venvy, stažené datasety a modely, vyrobí se znovu"
+    }
+  ]
+}

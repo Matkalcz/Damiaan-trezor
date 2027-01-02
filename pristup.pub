@@ -1,0 +1,3 @@
+# Verejne klice pocitacu, ze kterych Claude smi ridit obnovu Damiaana (pripoj.ps1).
+# matkalpc (Matesuv notebook), klic ~/.ssh/damiaan-obnova, pridan 2026-12-01
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMuyyeoa8iXFa+SoFNAzr2zJoobW2DVIujn30gXeDfA+ claude-obnova-damiaana
